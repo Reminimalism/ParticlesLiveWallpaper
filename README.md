@@ -1,6 +1,6 @@
 # Particles Live Wallpaper
 
-<img src="metadata/en-US/images/featureGraphic.png" />
+<img src="metadata/en-US/images/featureGraphic.jpg" />
 
 Particles hanging in a space, viewed with a lens blur effect. Colors change in day/night cycle. Device motion sensors are used to move and rotate the view.
 
@@ -11,10 +11,10 @@ Particles hanging in a space, viewed with a lens blur effect. Colors change in d
 ## Screenshots
 
 <p>
-  <img src="metadata/en-US/images/phoneScreenshots/1.png" width="20%" />
-  <img src="metadata/en-US/images/phoneScreenshots/2.png" width="20%" />
-  <img src="metadata/en-US/images/phoneScreenshots/5.png" width="20%" />
-  <img src="metadata/en-US/images/phoneScreenshots/6.png" width="20%" />
+  <img src="metadata/en-US/images/phoneScreenshots/1.jpg" width="20%" />
+  <img src="metadata/en-US/images/phoneScreenshots/2.jpg" width="20%" />
+  <img src="metadata/en-US/images/phoneScreenshots/5.jpg" width="20%" />
+  <img src="metadata/en-US/images/phoneScreenshots/6.jpg" width="20%" />
 </p>
 
 # About the software design
